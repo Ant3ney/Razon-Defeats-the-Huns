@@ -1,0 +1,26 @@
+[
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/Module.nvim_practice_env_01.gen.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/Module.nvim_practice_env_01.gen.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/Module.nvim_practice_env_01.gen.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/PerModuleInline.gen.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/PerModuleInline.gen.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/PerModuleInline.gen.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Source/nvim_practice_env_01/Proc_Class.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/Proc_Class.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/Proc_Class.cpp.obj"
+	},
+	{
+		"file": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Source/nvim_practice_env_01/nvim_practice_env_01.cpp",
+		"command": "\"C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/clang-cl.exe\" @\"C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/nvim_practice_env_01.cpp.obj.rsp\" ",
+		"directory": "C:/Program Files/Epic Games/UE_5.6/Engine/Source",
+		"output": "C:/Users/antho/Desktop/AnthonysFolder/Games/nvim_practice_env_01/Intermediate/Build/Win64/x64/UnrealEditor/Development/nvim_practice_env_01/nvim_practice_env_01.cpp.obj"
+	}
+]
